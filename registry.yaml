@@ -4,6 +4,20 @@
 # should build pages for, and indicates metadata such as tags, creation date and
 # authors for each page.
 
+- title: Answer from Sanity content with the OpenAI Agents SDK
+  path: examples/partners/sanity/sanity_context_agents_sdk.ipynb
+  slug: sanity-context-agents-sdk
+  description: Build a support agent that answers from content in Sanity through Sanity Context's MCP server, returns structured output that says whether the content covered the question, and routes uncovered questions to a person in code.
+  date: '2026-11-30'
+  authors:
+    - sanity-maha
+  tags:
+    - partners
+    - agents-sdk
+    - agents
+    - mcp
+    - structured-outputs
+
 - title: Build a voice agent that follows an SOP
   path: articles/sop_to_voice_agent_builder.md
   slug: sop-to-voice-agent-builder
